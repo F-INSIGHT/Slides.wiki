@@ -11,5 +11,5 @@
 * Majesty - Deep in the artifacts #1
 
 ## 1/19
-* ? - NSM : 네트워크 보안 모니터링
+* 13lackc4t - NSM : 네트워크 보안 모니터링
 * proneer - 윈도우 CIM과 최근 이슈
