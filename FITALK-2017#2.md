@@ -14,6 +14,6 @@
 *  - 망분리 위협 랜섬웨어 사례 공유
 
 ## 08/17
-*  - 실전 파일리스 악성코드 사고사례 분석
+* 김정욱 - JBoss 미들웨어 침해사고
 * hojinpk - Security Orchestration & Automation
 * yk100 - Wild Wild Field : challenge and response
