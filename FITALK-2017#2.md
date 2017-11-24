@@ -1,5 +1,5 @@
 ## 11/23
-*  - OSINT를 이용한 연관 분석
+* bl4cksh22p - OSINT를 이용한 연관 분석
 * - 보안감사 목적의 포렌식 사례
 * cpuu - Bitcoin Core 아티팩트 분석 연구 
 
