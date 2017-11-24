@@ -1,5 +1,5 @@
 ## 6/2
-* ? - OSINT
+* JG - OSINT
 * proneer - 선별 압수 시 쟁점
 
 ## 4/18
